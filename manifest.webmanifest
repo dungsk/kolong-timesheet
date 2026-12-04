@@ -1,0 +1,29 @@
+{
+ "name": "코롱이 타임시트",
+ "short_name": "타임시트",
+ "description": "시작~끝 시각만 적으면 6분 단위로 계산해 주는 코롱이 타임시트",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "ko",
+ "background_color": "#fdf1dc",
+ "theme_color": "#fdf1dc",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

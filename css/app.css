@@ -1,0 +1,18 @@
+:root{--sky:#fdf1dc;--sky-2:#fffaf1}
+/* 코롱이 타임시트 */
+/* timesheet */
+.ts-card + .ts-card{margin-top:14px}
+.ts-card h3{font-family:var(--display);font-weight:400;font-size:1.15rem;color:var(--navy);margin:0 0 10px}
+.tsrow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 2px;border-bottom:1px dashed var(--line);align-items:center}
+.tsrow .m{font-family:var(--display);color:var(--navy);min-width:0;overflow-wrap:anywhere}
+.tsrow .d{grid-column:1;font-size:.9rem;color:var(--ink-soft);min-width:0;overflow-wrap:anywhere}
+.tsrow .h{grid-row:1 / span 2;grid-column:2;text-align:right;font-family:var(--display);font-size:1.2rem;color:var(--navy);font-variant-numeric:tabular-nums}
+.tsrow .acts{grid-column:1 / -1;display:flex;gap:6px;margin-top:4px}
+.subh{font-family:var(--display);font-weight:400;font-size:1rem;color:var(--navy);margin:12px 0 4px}
+.calc{display:flex;align-items:center;gap:10px;margin-top:12px}
+.calcv{flex:1;min-width:0;color:var(--navy);font-family:var(--display)}
+.calcv b{font-weight:400;font-size:2rem;font-variant-numeric:tabular-nums}
+.calcv small{display:block;font-family:var(--body);font-size:.8rem;color:var(--ink-soft)}
+#tsForm.editing{border-color:var(--blush);box-shadow:0 0 0 3px var(--blush-soft),var(--shadow)}
+.tsrow.editing{background:var(--blush-soft);border-radius:12px}
+.status-top{margin:0 0 10px;min-height:1.6em}
